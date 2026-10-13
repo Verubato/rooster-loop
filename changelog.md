@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.5
+
+Updated for patch 12.1.5.
+
 ## 1.2.4
 
 Added WoW Forever support.
