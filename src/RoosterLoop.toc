@@ -1,8 +1,8 @@
-## Interface: 120105, 120100, 16001, 120007, 120001, 120000, 110207, 50504, 40402, 38002, 38000, 30405, 30300, 20506, 11509
+## Interface: 120107, 120105, 120100, 16001, 120007, 120001, 120000, 110207, 50504, 40402, 38002, 38000, 30405, 30300, 20506, 11509
 ## Title: RoosterLoop
 ## Notes: Plays the Robin Hood rooster whistle song on certain conditions.
 ## Author: Verz
-## Version: 1.2.5
+## Version: 1.2.6
 ## SavedVariables: RoosterLoopDB
 ## IconTexture: Interface\AddOns\RoosterLoop\Icon.blp
 ## X-Curse-Project-ID: 1418786
